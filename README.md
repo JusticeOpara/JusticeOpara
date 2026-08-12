@@ -8,7 +8,11 @@
 
  👯 I’m looking to collaborate on Full-stack Developer Projects
 
- 📫 How to reach me: justiceopara33@gmail.com / 07043434530
+ 🤔 I’m seeking help with learning DevOps & Cloud Engineering, etc.
+
+ 💬 Ask me about Web Dev.
+
+ 📫 How to reach me: justiceopara33@gmail.com
 
  😄 Pronouns: he / his
 
