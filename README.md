@@ -4,11 +4,11 @@
 
  🔭 I’m currently looking for Jobs.
 
- 🌱 I’m currently learning DevOps and Cloud, and I'm also proficient in JavaScript, React, Vue, TypeScript, NextJS and React Native
+ 🌱 I’m currently learning  AI & Cloud, and I'm also proficient in JavaScript, React, Vue, TypeScript, NextJS and React Native
 
  👯 I’m looking to collaborate on Full-stack Developer Projects
 
- 🤔 I’m seeking help with learning DevOps & Cloud Engineering, etc.
+ 🤔 I’m seeking help with learning AI & Cloud Engineering, etc.
 
  💬 Ask me about Web Dev.
 
@@ -16,4 +16,4 @@
 
  😄 Pronouns: he / his
 
- ⚡ Fun fact: I love playing basketball, position: shooting guard.
+ ⚡ Fun fact: I love playing basketball; position: shooting guard.
