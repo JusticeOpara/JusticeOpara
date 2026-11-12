@@ -4,7 +4,7 @@
 
  🔭 I’m currently looking for Jobs.
 
- 🌱 I’m currently learning  AI & Cloud, and I'm also proficient in JavaScript, React, Vue, TypeScript, NextJS and React Native
+ 🌱 I’m currently learning  AI & Co, and I'm also proficient in JavaScript, React, Vue, TypeScript, NextJS and React Native
 
  👯 I’m looking to collaborate on Full-stack Developer Projects
 
