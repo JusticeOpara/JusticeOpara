@@ -2,8 +2,6 @@
 
  Enthusiastic software developer with a passion for continuous learning. Strong in organisation, presentation, and time management. Demonstrated integrity and teamwork skills. Effective in strategic and tactical problem-solving.
 
- 🔭 I’m currently looking for Jobs.
-
  🌱 I’m currently learning  AI & Co, and I'm also proficient in JavaScript, React, Vue, TypeScript, NextJS and React Native
 
  👯 I’m looking to collaborate on Full-stack Developer Projects
