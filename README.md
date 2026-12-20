@@ -6,8 +6,6 @@
 
  👯 I’m looking to collaborate on Full-stack Developer Projects
 
- 🤔 I’m seeking help with learning AI & Cloud Engineering, etc.
-
  💬 Ask me about Web Dev.
 
  📫 How to reach me: justiceopara33@gmail.com
